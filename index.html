@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, John</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1B2A41;
+    --navy-deep:#111C2C;
+    --mustard:#E8A33D;
+    --cream:#F5EFE2;
+    --cream-dim:#C9C0AC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    color:var(--cream);
+    font-family:'Nunito Sans',sans-serif;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:2rem 1.5rem;
+    position:relative;
+    overflow-x:hidden;
+  }
+  .display{ font-family:'Fraunces',serif; }
+
+  /* string lights across the top */
+  .lights{
+    position:fixed;
+    top:0; left:0; right:0;
+    height:120px;
+    pointer-events:none;
+    z-index:0;
+  }
+  .lights svg{ width:100%; height:100%; }
+  .bulb{ animation:twinkle 2.4s ease-in-out infinite; }
+  .bulb:nth-child(2n){ animation-delay:0.6s; }
+  .bulb:nth-child(3n){ animation-delay:1.2s; }
+  @keyframes twinkle{
+    0%,100%{ opacity:0.55; }
+    50%{ opacity:1; }
+  }
+
+  main{
+    position:relative;
+    z-index:1;
+    max-width:34rem;
+    text-align:center;
+    padding:2rem 0;
+  }
+  .eyebrow{
+    color:var(--mustard);
+    font-weight:600;
+    letter-spacing:0.25em;
+    text-transform:uppercase;
+    font-size:0.75rem;
+    margin-bottom:1.2rem;
+  }
+  h1{
+    font-size:clamp(2.6rem,9vw,4.6rem);
+    font-weight:700;
+    line-height:1.05;
+    color:var(--cream);
+  }
+  h1 em{
+    font-style:italic;
+    color:var(--mustard);
+  }
+  .funny{
+    margin-top:1.3rem;
+    font-size:clamp(1.05rem,2.6vw,1.3rem);
+    color:var(--cream-dim);
+    font-weight:400;
+  }
+  .divider{
+    width:60px;
+    height:2px;
+    background:var(--mustard);
+    margin:2.5rem auto;
+    opacity:0.6;
+  }
+  .message{
+    font-family:'Fraunces',serif;
+    font-size:clamp(1.15rem,3vw,1.5rem);
+    line-height:1.6;
+    color:var(--cream);
+    font-weight:500;
+  }
+  .message strong{ color:var(--mustard); font-weight:700; }
+  .signoff{
+    margin-top:2.5rem;
+    font-size:0.95rem;
+    color:var(--cream-dim);
+  }
+  .signoff .heart{ color:var(--mustard); }
+
+  .video-wrap{width:100%;aspect-ratio:16/9;margin:2rem 0 0;border-radius:14px;overflow:hidden;background:var(--navy-deep);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .video-wrap iframe{display:block;width:100%;height:100%;border:0}
+
+  @media (max-width:600px){
+    body{padding:1.25rem 1rem;align-items:flex-start}
+    main{width:100%;padding:5rem 0 1.5rem}
+    .lights{height:90px}
+    .eyebrow{font-size:.68rem;letter-spacing:.18em;margin-bottom:.9rem}
+    h1{font-size:clamp(2.4rem,13vw,3.5rem)}
+    .funny{margin-top:1rem;font-size:1rem}
+    .divider{margin:1.75rem auto}
+    .message{font-size:1.12rem;line-height:1.55}
+    .video-wrap{margin-top:1.5rem;border-radius:10px}
+    .signoff{margin-top:1.75rem;padding-bottom:1rem}
+  }
+  @media (max-width:380px){main{padding-top:4.5rem}.message{font-size:1.05rem}}
+
+  @media (prefers-reduced-motion: reduce){ .bulb{ animation:none; } }
+</style>
+</head>
+<body>
+
+<div class="lights">
+  <svg viewBox="0 0 1000 120" preserveAspectRatio="none">
+    <path d="M0,10 Q125,60 250,10 T500,10 T750,10 T1000,10" fill="none" stroke="#3a4a63" stroke-width="2"/>
+    <g fill="#E8A33D">
+      <circle class="bulb" cx="20" cy="14" r="6"/>
+      <circle class="bulb" cx="110" cy="42" r="6"/>
+      <circle class="bulb" cx="200" cy="18" r="6"/>
+      <circle class="bulb" cx="290" cy="42" r="6"/>
+      <circle class="bulb" cx="380" cy="18" r="6"/>
+      <circle class="bulb" cx="470" cy="42" r="6"/>
+      <circle class="bulb" cx="560" cy="18" r="6"/>
+      <circle class="bulb" cx="650" cy="42" r="6"/>
+      <circle class="bulb" cx="740" cy="18" r="6"/>
+      <circle class="bulb" cx="830" cy="42" r="6"/>
+      <circle class="bulb" cx="920" cy="18" r="6"/>
+      <circle class="bulb" cx="990" cy="30" r="6"/>
+    </g>
+  </svg>
+</div>
+
+<main>
+  <div class="eyebrow">46 Candles &middot; One Cake</div>
+  <h1>Happy Birthday,<br><em>John</em></h1>
+  <p class="funny">you're sigma cuh</p>
+
+  <div class="divider"></div>
+
+  <p class="message">Jokes aside — you're a <strong>genuinely great dad</strong>, and every year we get to celebrate you is a good one. Hope today is exactly as good as you deserve.</p>
+
+  <div class="video-wrap">
+  <iframe
+    src="https://www.youtube.com/embed/Usb0OnhGJXg"
+    title="YouTube video player"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <p class="signoff">Happy Birthday, John. Love you <span class="heart">&hearts;</span></p>
+</main>
+
+</body>
+</html>
